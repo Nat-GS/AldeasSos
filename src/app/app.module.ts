@@ -4,11 +4,13 @@ import { BrowserModule } from '@angular/platform-browser';
 import { AppRoutingModule } from './app-routing.module';
 import { AppComponent } from './app.component';
 import { Nivel5Component } from './nivel5/nivel5.component';
+import { Nivel2Component } from './nivel2/nivel2.component';
 
 @NgModule({
   declarations: [
     AppComponent,
-    Nivel5Component
+    Nivel5Component,
+    Nivel2Component
   ],
   imports: [
     BrowserModule,
