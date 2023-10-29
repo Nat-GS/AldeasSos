@@ -34,36 +34,3 @@
   button:hover {
     background-color: #0056b3;
   }
-  .card img {
-    width: 50px;
-    height: 50px;
-  }
-  /* nivel2.component.css */
-
-.fraction-container {
-    display: flex;
-    align-items: center;
-    font-size: 24px;
-  }
-  
-  .fraction {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin: 0 10px;
-  }
-  
-  .numerator, .denominator {
-    border-bottom: 1px solid #000;
-    padding: 5px;
-  }
-  
-  .separator {
-    margin: 2px;
-  }
-  
-  .operation, .equals {
-    font-size: 30px;
-    margin: 0 10px;
-  }
-  

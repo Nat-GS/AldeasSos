@@ -4,10 +4,19 @@
       <div *ngIf="currentMessage">
         <h2>{{ currentMessage.title }}</h2>
         <div [innerHTML]="currentMessage.content"></div>
+        <div class="input-section" style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
+          <input type="text" id="input1" placeholder="" style="width: 25px; padding: 5px;">
+          <img src="assets/images/nivel2/linea.png" style="width: 50px;height: 20px;">
+          <input type="text" id="input2" placeholder="" style="width: 25px; padding: 5px;">
+        </div>
+      </div>
+      <div class="result" *ngIf="result !== undefined">
+        <p>Resultado: {{ result }}</p>
       </div>
       <div class="button-container">
         <button *ngIf="currentIndex !== 0" (click)="previous()">Previo</button>
-        <button *ngIf="currentIndex !== 9" (click)="next()">{{ currentIndex === 8 ? 'Enviar' : 'Siguiente' }}</button>
+        <button *ngIf="currentIndex !== 10" (click)="calculate()">Revisar</button>
+        <button *ngIf="currentIndex !== 10" (click)="next()">{{ currentIndex === 9 ? 'Enviar' : 'Siguiente' }}</button>
       </div>
     </div>
   </div>
