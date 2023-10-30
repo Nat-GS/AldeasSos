@@ -1,13 +1,40 @@
-<div class="container">
+<app-navbar [navbarText]="'Fracciones: Adición y sustracción de fracciones homogéneas y heterogéneas'"></app-navbar>
+<div class="container1">
+  <div class="container2">
+      <div class="card2">
+          <h4>Adición y sustracción de fracciones homogéneas</h4>
+          <img src="../../assets/images/nivel2/bloques.png" width="100" height="100">
+          <p>Imagina que estás jugando con bloques de LEGO. Cada bloque es como una fracción. Cuando sumas fracciones homogéneas, estás juntando bloques del mismo tamaño. Por ejemplo, si tienes 3 bloques azules y agregas 2 bloques más, tendrás 5 bloques azules en total.<br>
+              En cambio, cuando restas fracciones homogéneas, estás quitando algunos bloques de los que ya tienes. Si tenías 7 bloques rojos y quitas 3 bloques, te quedan 4 bloques rojos.<br>
+              Así que, sumar fracciones homogéneas es como juntar más bloques del mismo tipo, y restar fracciones homogéneas es como quitar algunos de esos bloques del mismo tipo.<br><br></p>
+      </div>
+      <div class="card2">
+          <h4>Adición y sustracción de fracciones heterogéneas</h4>
+          <img src="../../assets/images/nivel2/caja-de-pizza.png"  width="100" height="100">
+          <img src="../../assets/images/nivel2/galleta.png" width="100" height="100">
+          <p>La adición de fracciones heterogéneas es como mezclar cosas diferentes. Es como sumar trozos de pizza y galletas. Por ejemplo, si tienes 1/4 de una pizza y 1/3 de una galleta, al sumarlos, obtendrás una cantidad diferente que es una mezcla de pizza y galleta.<br>
+              La sustracción de fracciones heterogéneas es como quitar partes de cosas diferentes. Si tienes 5/6 de un helado y 1/4 de una dona, al restarlos, obtendrás una cantidad que es menos que lo que tenías de cada postre.<br>
+              En resumen, la adición de fracciones heterogéneas es como mezclar cosas diferentes, y la sustracción es como quitar partes de cosas diferentes para obtener una nueva cantidad.</p>
+      </div>
+  </div>
+  <div class="container2">
     <div class="card">
-      <h1>Ejercicio Uno</h1>
+      <div class="video-container">
+        <h4>Apredamos con un video!</h4>
+        <iframe width="600" height="400" src="https://youtu.be/uMg4o96b3as" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="container2">
+    <div class="card">
+      <h1>Ejercicios</h1>
       <div *ngIf="currentMessage">
         <h2>{{ currentMessage.title }}</h2>
         <div [innerHTML]="currentMessage.content"></div>
         <div class="input-section" style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
           <input type="text" id="input1" placeholder="" style="width: 25px; padding: 5px;">
-          <img src="assets/images/nivel2/linea.png" style="width: 50px;height: 20px;">
-          <input type="text" id="input2" placeholder="" style="width: 25px; padding: 5px;">
+          <img src="assets/images/nivel2/linea.png" style="width: 50px; height: 20px;">
+          <input type="text" id="input2" placeholder="" style="width: 25px; padding:5px;">
         </div>
       </div>
       <div class="result" *ngIf="result !== undefined">
@@ -20,4 +47,5 @@
       </div>
     </div>
   </div>
-  
+</div>
+<app-footbar [nivelText]="'Nivel 5'"></app-footbar>

@@ -1,7 +1,12 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
+import { Nivel2Component } from './nivel2/nivel2.component';
+import { Nivel5Component } from './nivel5/nivel5.component';
 
-const routes: Routes = [];
+const routes: Routes = [
+  { path: 'app-nivel5', component: Nivel5Component },
+  { path: 'app-nivel2', component: Nivel2Component },
+];
 
 @NgModule({
   imports: [RouterModule.forRoot(routes)],
