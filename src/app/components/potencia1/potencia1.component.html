@@ -1,0 +1,74 @@
+<div class="container">
+    <h1>Aprendamos Potencias juntos</h1>s
+    <div class="contenedorletras">
+    <h2>En el mundial de fútbol Qatar 2022 hay una villa de deportistas donde
+        residen los jugadores de fútbol durante la celebración de este torneo.
+        <br>La villa de deportistas tiene TRES edificios de TRES pisos, 
+        <br>en cada piso hay TRES departamentos
+        <br>y en cada departamento residen TRES futbolistas. 
+        <br> <br>   Se debe calcular el NUMERO de futbolistas
+        que residen (viven) en la villa de deportistas.</h2>
+    </div>
+        <div *ngIf="step >= 1" class="explanation">
+            <p *ngIf="step === 1">Imaginemos 3 edificios primero</p>
+            <p *ngIf="step === 2">Después los 3 pisos en cada edificio</p>
+            <p *ngIf="step === 3">Y finalmente los 3 jugadores en cada piso de los edificios</p>
+          </div>
+        
+          <div class="building">
+            <div *ngFor="let block of blocks" class="block">
+              <div *ngFor="let floor of block.floors" class="floor">
+                <div *ngFor="let apartment of floor.apartments" class="apartment">
+                  <img *ngIf="showPlayers" src="path_to_your_image.jpg" alt="Jugador">
+                </div>
+              </div>
+            </div>
+          </div>
+        
+          <button (click)="continue()">Continuar</button>
+          <button (click)="goBack()" *ngIf="step > 1">Atrás</button>
+          <div class="contenedorletras">
+            <div class="contenedorletras">
+                <h2>El resultado seria 3x3x3 = 27
+                    <br>En potencia se le dice: 3 elevado a 3</h2>
+
+<p>¿Qué es una potencia?
+    La potenciación es la multiplicación de un número por sí mismo varias veces. El
+    número que vamos a multiplicar se llama base, la cantidad de veces que se multiplica,
+    se llama exponente.
+<br>
+
+Ejemplos:
+<br>
+• 2<sup>2</sup> = 2 x 2 = 4 <br>
+• 2<sup>3</sup> = 3 x 3 x 3 = 8<br>
+• 2<sup>4</sup> = 2 x 2 x 2 x 2 = 16<br>
+• 2<sup>5</sup> = 2 x 2 x 2 x 2 x 2 = 32<br>
+• 3<sup>2</sup> = 3 x 3 = 9<br>
+• 3<sup>3</sup> = 3 x 3 x 3 = 27<br>
+
+Cuando un producto tiene sus factores iguales, podemos expresarlos en forma de POTENCIA:
+<br> <br>
+3 x 3 x 3 = 27 
+<br>3<sup>3</sup>
+= 27
+</p>
+          </div>
+          <div class="contenedorletras">
+            <h2>Analizamos y resolvemos. Si tenemos cinco recipientes, cada uno con
+                cinco bolsas en cuyo interior hay cinco canicas, ¿cuántas canicas en total tenemos?
+                <br> <br>
+                Elementos de una potencia:</h2>
+                <p>
+                    <br>• Base: es el número o factor que se multiplica.
+                    <br>• Exponente: es la cantidad de veces que se multiplica la base.
+                    <br>• Potencia: es el producto de multiplicar factores iguales.</p>
+            <div class="centrear">
+                <img src="/src/assets/potencia.jpg" alt="imagen potencia">
+                
+            </div>
+                    
+                </div>
+          
+        </div>
+  
