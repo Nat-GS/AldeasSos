@@ -3,7 +3,8 @@
     justify-content: center;
     align-items: center;
     background-color: #65A6E1;
-    height: 40px; 
+    height: 40px;
+    position: relative;
   }
   
   .footbar-content {
@@ -11,12 +12,16 @@
   }
   
   .custom-button {
-    border: 1px solid #FFEA20; 
-    border-radius: 10px; 
-    background-color: #FFEA20; 
-    color: black; 
+    border: 1px solid #FFEA20;
+    border-radius: 10px;
+    background-color: #FFEA20;
+    color: black;
     cursor: pointer;
-    padding: 8px 20px; 
-    font-size: 1rem; 
-    margin: 0; 
+    padding: 8px 20px;
+    font-size: 1rem;
+    margin: 0;
+    position: absolute;
+    top: -20px; 
+    left: 46.5%; 
+    z-index: 1; 
   }

@@ -7,6 +7,7 @@ import { Nivel5Component } from './nivel5/nivel5.component';
 import { Nivel2Component } from './nivel2/nivel2.component';
 import { NavbarComponent } from './navbar/navbar.component';
 import { FootbarComponent } from './footbar/footbar.component';
+import { Nivel1Component } from './nivel1/nivel1.component';
 
 @NgModule({
   declarations: [
@@ -14,7 +15,8 @@ import { FootbarComponent } from './footbar/footbar.component';
     Nivel5Component,
     Nivel2Component,
     NavbarComponent,
-    FootbarComponent
+    FootbarComponent,
+    Nivel1Component
   ],
   imports: [
     BrowserModule,

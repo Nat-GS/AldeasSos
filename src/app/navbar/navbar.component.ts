@@ -7,12 +7,11 @@ import { Component, Input } from '@angular/core';
 })
 export class NavbarComponent {
   @Input() navbarText: string='';
-  isSoundOn: boolean = true; // Inicialmente el sonido está activado
+  isSoundOn: boolean = true; 
   audioElement: HTMLAudioElement;
 
   constructor() {
-    // Inicializa el elemento de audio con el sonido que desees reproducir
-    this.audioElement = new Audio('ruta/sonido.mp3'); // Reemplaza 'ruta/sonido.mp3' con la ubicación de tu archivo de sonido
+    this.audioElement = new Audio('../../assets/sounds/playa_1.mp3'); 
   }
 
   toggleSound() {
