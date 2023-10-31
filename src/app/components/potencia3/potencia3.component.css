@@ -1,51 +1,111 @@
-/* potencia3.component.css */
+/* potencia2.component.css */
 
-:host {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 100vh;
-  background-image: url('/src/assets/potencia.jpg'); 
+/* Estilo global para el componente */
+
+  
+  /* Estilo para los títulos */
+  h2, h3 {
+    text-align: center;
+    color: #333;
+  }
+  
+  /* Estilo para las opciones */
+  input[type="radio"] {
+    margin-right: 10px;
+  }
+  
+  label {
+    font-size: 18px;
+    color: #555;
+  }
+  
+  /* Estilo para el botón */
+  button {
+    display: block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #4CAF50; /* Verde */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  button:hover {
+    background-color: #45a049;
+  }
+  
+
+  /* Estilos para el fondo con imagen fija y opacidad */
+.container1 {
+  background-image: url('../../../assets/images/mapaplaya.jpeg');
   background-size: cover;
-  background-repeat: no-repeat;
   background-position: center;
-  font-family: 'Arial', sans-serif;
+  background-repeat: no-repeat;
+  position: relative;
+  z-index: 1;
+  height: 100vh; 
 }
 
-.quiz-container {
-  padding: 20px;
-  border-radius: 15px;
-  background-color: rgba(255, 255, 255, 0.8);
-  width: 60%;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+.container1::before {
+  content: "";
+  background-color: rgba(0, 0, 0, 0.5); 
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+.container2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
 }
 
-h2 {
+.card {
   text-align: center;
-  color: #333;
+  border: 1px solid black;
+  background-color: #65A6E1;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 70%;
 }
 
-input[type="radio"] {
-  margin-right: 10px;
+.card2 {
+  text-align: center;
+  border: 1px solid black;
+  background-color: #65A6E1;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 40%;
+  margin-right: 50px;
+  margin-left: 50px;
 }
 
-label {
-  font-size: 18px;
-  color: #555;
+
+h1 {
+  font-size: 24px;
+}
+
+.button-container {
+  margin-top: 20px;
 }
 
 button {
-  display: block;
-  margin-top: 20px;
+  margin: 0 10px;
   padding: 10px 20px;
-  background-color: #4CAF50;
-  color: white;
   border: none;
   border-radius: 5px;
+  background-color: #ffe920b4;
+  color: black;
   cursor: pointer;
-  transition: background-color 0.3s;
 }
 
 button:hover {
-  background-color: #45a049;
+  background-color: #FFEA20;
 }
