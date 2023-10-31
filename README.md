@@ -1,27 +1,33 @@
-# AldeasSos
+# APLICACIONES INFORMÁTICAS DE FORTALECIMIENTO DEL DESARROLLO EDUCATIVO EN MATEMÁTICAS 
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.1.
+El proyecto para Aldeas Infantiles es un proyecto educativo emocionante dirigido a niños de quinto de primaria, diseñado para fomentar el aprendizaje interactivo y divertido de matemáticas a través de una cautivadora historia. El proyecto sumerge a los niños en las maravillas de las islas de Oceanía, donde siguen las aventuras de Pingo, un simpático pingüino, mientras descubre un nuevo mundo lleno de vida marina y tesoros.
+
+## Este proyecto esta desarrollado con:
+
+- [Angular CLI](https://github.com/angular/angular-cli) version 16.2.1.
 
 ## Development server
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+Para correr el servidor:
+```
+ng serve
+```
+Redireccionara a la ruta `http://localhost:4200/`.
 
 ## Code scaffolding
+Para generar un nuevo componente:
+```
+ng generate component component-name
+```
+Tambien se puede usar para crear:
+```
+ng generate directive|pipe|service|class|guard|interface|enum|module
+```
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## Este proyecto contiene las siguientes pantallas principales:
 
-## Build
+### Menú del nivel 5 (curso quinto de primaria)
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+### Modelo de subnivel (nivel 1 del curso quinto de primaria)
 
-## Running unit tests
-
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+### Modelo de subnivel (nivel 4 del curso quinto de primaria)
