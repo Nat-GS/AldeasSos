@@ -16,6 +16,10 @@ import { NavbarComponent } from './navbar/navbar.component';
 import { FootbarComponent } from './footbar/footbar.component';
 import { Nivel1Component } from './components/nivel1/nivel1.component';
 import { MapaCursoQuintoComponent } from './mapa-curso-quinto/mapa-curso-quinto.component';
+import { Estadistica1Component } from './components/estadistica1/estadistica1.component';
+import { Estadistica2Component } from './components/estadistica2/estadistica2.component';
+import { Estadistica3Component } from './components/estadistica3/estadistica3.component';
+
 
 
 @NgModule({
@@ -32,7 +36,11 @@ import { MapaCursoQuintoComponent } from './mapa-curso-quinto/mapa-curso-quinto.
     NavbarComponent,
     FootbarComponent,
     Nivel1Component,
-    MapaCursoQuintoComponent
+    MapaCursoQuintoComponent,
+    Estadistica1Component,
+    Estadistica2Component,
+    Estadistica3Component,
+
   ],
   imports: [
     BrowserModule,

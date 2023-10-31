@@ -1,0 +1,49 @@
+
+<app-navbar [navbarText]="'Números primos y compuestos'"></app-navbar>
+<div class="container1">
+  <div class="container2">
+      <div class="card2">
+          <h2>Estadística: ¡Aprende con imágenes!</h2>
+          <p>Historia de Bella Vista: <br>
+            Hoy en Bella Vista tuvieron una votación para elegir a su líder. Los votos se representaron con rayitas. Imagina que cada rayita es un voto para alguien. ¡Vamos a ver quién ganó!</p>
+          <img src="../../assets/images/nivel10/estadistica_img1.png" width="300" height="200">
+         
+      </div>
+
+  </div>
+  <div class="container2">
+    <div class="card">
+      <div class="video-container">
+        <h2>Apredamos con un video!</h2>
+        
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/nFB-1Y1yMdo?si=-5j_PwFl-q_PH6OL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="container2">
+    <div class="card">
+      <h1>Ayúdame con estos problemas!</h1>
+      <div *ngIf="currentMessage">
+        <h2>{{ currentMessage.title }}</h2>
+        <div [innerHTML]="currentMessage.content"></div>
+        <div class="input-section" style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
+            <label>
+              <input type="radio" name="resultChoice" (change)="setChoice('Primo')"> Primo
+            </label>
+            <label>
+              <input type="radio" name="resultChoice" (change)="setChoice('Compuesto')"> Compuesto
+            </label>
+        </div>
+          
+      <div class="result" *ngIf="result !== undefined">
+        <p>Resultado: {{ result }}</p>
+      </div>
+      <div class="button-container">
+        <button *ngIf="currentIndex !== 0" (click)="previous()">Previo</button>
+        <button *ngIf="currentIndex !== 10" (click)="calculate()">Revisar</button>
+        <button *ngIf="currentIndex !== 10" (click)="next()">{{ currentIndex === 9 ? 'Enviar' : 'Siguiente' }}</button>
+      </div>
+    </div>
+  </div>
+</div>
+<app-footbar [nivelText]="'Nivel 5'"></app-footbar>
