@@ -8,6 +8,9 @@ import { Nivel5Component } from './components/nivel5/nivel5.component';
 import { Nivel4Component } from './components/nivel4/nivel4.component';
 import { Nivel3Component } from './components/nivel3/nivel3.component';
 import { Nivel6Component } from './components/nivel6/nivel6.component';
+import { Potencia1Component } from './components/potencia1/potencia1.component';
+import { Potencia2Component } from './components/potencia2/potencia2.component';
+import { Potencia3Component } from './components/potencia3/potencia3.component';
 
 @NgModule({
   declarations: [
@@ -15,7 +18,10 @@ import { Nivel6Component } from './components/nivel6/nivel6.component';
     Nivel5Component,
     Nivel4Component,
     Nivel3Component,
-    Nivel6Component
+    Nivel6Component,
+    Potencia1Component,
+    Potencia2Component,
+    Potencia3Component
   ],
   imports: [
     BrowserModule,
