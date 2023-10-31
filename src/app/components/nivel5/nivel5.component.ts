@@ -31,9 +31,9 @@ export class Nivel5Component {
     if (respuestaSeleccionadae1) {
       //Ejercicio 1
       const valorRespuestae1 = parseFloat(respuestaSeleccionadae1.value);
-      const pNumeroe1 = parseFloat(document.querySelector('p[pnumeroe1="3"]')?.getAttribute('pnumeroe1') as string);
-      const sNumeroe1 = parseFloat(document.querySelector('p[snumeroe1="1"]')?.getAttribute('snumeroe1') as string);
-      const tNumeroe1 = parseFloat(document.querySelector('p[tnumeroe1="15"]')?.getAttribute('tnumeroe1') as string);
+      const pNumeroe1 = parseFloat(document.querySelector('p[pnumeroe1="5"]')?.getAttribute('pnumeroe1') as string);
+      const sNumeroe1 = parseFloat(document.querySelector('p[snumeroe1="3"]')?.getAttribute('snumeroe1') as string);
+      const tNumeroe1 = parseFloat(document.querySelector('p[tnumeroe1="200"]')?.getAttribute('tnumeroe1') as string);
       console.log('pNumeroe1:', pNumeroe1);
       console.log('sNumeroe1:', sNumeroe1);
       console.log('tNumeroe1:', tNumeroe1);
