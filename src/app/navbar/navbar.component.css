@@ -1,0 +1,19 @@
+.navbar {
+    background-color: #65A6E1;
+    padding: 10px 20px;
+    height: 20px; 
+}
+
+.navbar-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 20px; 
+}
+
+.volume-icon {
+    cursor: pointer;
+    color: black;
+    font-size: 20px;
+}
+  
