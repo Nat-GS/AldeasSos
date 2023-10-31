@@ -1,6 +1,6 @@
 /* Estilos para el fondo con imagen fija y opacidad */
 .container1 {
-    background-image: url('../../assets/images/mapaplaya.jpeg');
+    background-image: url('../../../assets/images/mapaplaya.jpeg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
