@@ -1,1 +1,106 @@
-<p>estadistica2 works!</p>
+
+<app-navbar [navbarText]="'Estadistica'"></app-navbar>
+<div class="container1">
+  <div class="container2">
+      <div class="card2">
+          <h2>Estadística: ¡Aprende con imágenes!</h2>
+          <p>Historia de Bella Vista: <br>
+            Hoy en Bella Vista tuvieron una votación para elegir a su líder. Los votos se representaron con rayitas. Imagina que cada rayita es un voto para alguien. ¡Vamos a ver quién ganó!</p>
+          <img src="../../assets/images/nivel10/estadistica_img1.png" width="300" height="200">
+         
+      </div>
+
+</div>    
+  <div class="container2">
+    <div class="card">
+      <div class="video-container">
+        <h2>Apredamos con un video!</h2>
+        
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/nFB-1Y1yMdo?si=-5j_PwFl-q_PH6OL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <div class="container2">
+    <div class="card2">
+        <h2>Ejemplo: <br> 
+            Se realiza un censo de niñas y niños por año de escolaridad para conocer la
+            cantidad de niñas y niños.</h2>
+        
+        <img src="../../assets/images/nivel10/estadistica_img2.png" width="600" height="400">
+        <h3>Partes de una representación pictográfca
+        <br>De acuerdo al cuadro anterior respondemos las siguientes preguntas:
+                <p>¿Cuántas niñas y niños estudian en el Quinto año de escolaridad? <br>
+                    De Cuarto a Sexto, ¿cuántas niñas y cuántos niños estudian?</p>
+
+       <h3>Realizamos una encuesta sobre el color de las movilidades que pasan por
+                        tu Unidad Educativa. Representamos en un pictograma e interpretamos.</h3>
+        </h3>
+
+    </div>
+
+</div>  
+
+<div class="container2">
+    <div class="card2">
+        <h2>¿Qué es un gráfico de barras simples?</h2>
+        <p>Es una forma de representación de valores estudiados, situados en dos ejes. Puede
+            utilizarse para mostrar el progreso de una variable a lo largo de un periodo de tiempo
+            o para comparar los valores de
+            diferentes categorías.
+            Estas gráfcas son las más
+            sencillas para comprender.
+            Para crear una buena gráfca
+            de barras sea cual sea el tipo,
+            todas sus barras deben tener
+            el mismo ancho y el espacio
+            que las separe debe ser igual.</p>
+        <img src="../../assets/images/nivel10/estadistica_img3.png" width="600" height="400">
+        <p>Ejemplos. Observamos el
+            siguiente gráfico de barras
+            simples y respondemos</p>.
+            <br>
+            <img src="../../assets/images/nivel10/estadistica_img4.png" width="600" height="400">
+    
+            <h3>Con la ayuda de las barras simples respondemos las siguientes preguntas:</h3>
+        <p>
+            <br>• ¿Cuántos estudiantes preferen ver las Tv clases?
+            <br>• ¿Cuántos estudiantes preferen ver dibujos animados?
+            <br>• ¿Cuántos estudiantes ven dibujos animados y Tv clases?
+            <br>• ¿Cuál es el programa favorito?
+
+
+        </p>
+        </div>
+
+</div> 
+
+
+  <div class="container2">
+    <div class="card">
+      <h1>Ayúdame con estos problemas!</h1>
+      <div class="quiz-container">
+        <h2>Con la grafica de arriba, responde las preguntas:</h2>
+        
+        <div *ngIf="currentQuestionIndex < questions.length">
+          <h3>{{ questions[currentQuestionIndex].question}}</h3>
+          <div *ngFor="let option of questions[currentQuestionIndex].options">
+            <input 
+              type="radio" 
+              [value]="option" 
+              [(ngModel)]="selectedAnswer"
+              name="answers">
+            <label [innerHTML]="option"></label>
+          </div>
+          <button (click)="checkAnswer()">Responder</button>
+        </div>
+        
+        <div *ngIf="currentQuestionIndex === questions.length">
+          <h3>¡Has completado el quiz!</h3>
+        </div>
+        
+        </div>
+    </div>
+  </div>
+</div>
+<app-footbar [nivelText]="'Nivel 5'"></app-footbar>
