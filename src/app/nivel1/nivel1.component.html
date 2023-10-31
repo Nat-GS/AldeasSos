@@ -1,0 +1,49 @@
+<app-navbar [navbarText]="'Números primos y compuestos'"></app-navbar>
+<div class="container1">
+  <div class="container2">
+      <div class="card2">
+          <h4>Número primo</h4>
+          <img src="../../assets/images/nivel1/galletas.png" width="100" height="100">
+          <p>Un número primo es como una galleta que no se puede dividir en partes iguales. Solo se puede dividir en 1 trozo y en sí mismo. Por ejemplo, el número 7 es primo porque solo se puede dividir en 1 y 7.</p>
+      </div>
+      <div class="card2">
+          <h4>Número compuesto</h4>
+          <img src="../../assets/images/nivel1/pizza.png"  width="100" height="100">
+          <p>Un número compuesto es como una pizza que se puede dividir en partes iguales. Puedes dividirla en al menos 2 trozos. Por ejemplo, el número 6 es compuesto porque puedes dividirlo en 2 trozos: 2 y 3.</p>
+      </div>
+  </div>
+  <div class="container2">
+    <div class="card">
+      <div class="video-container">
+        <h4>Apredamos con un video!</h4>
+        <iframe width="600" height="400" src="https://youtu.be/0rM2i0Qd300" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="container2">
+    <div class="card">
+      <h1>Ayúdame con estos problemas!</h1>
+      <div *ngIf="currentMessage">
+        <h2>{{ currentMessage.title }}</h2>
+        <div [innerHTML]="currentMessage.content"></div>
+        <div class="input-section" style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
+            <label>
+              <input type="radio" name="resultChoice" (change)="setChoice('Primo')"> Primo
+            </label>
+            <label>
+              <input type="radio" name="resultChoice" (change)="setChoice('Compuesto')"> Compuesto
+            </label>
+        </div>
+          
+      <div class="result" *ngIf="result !== undefined">
+        <p>Resultado: {{ result }}</p>
+      </div>
+      <div class="button-container">
+        <button *ngIf="currentIndex !== 0" (click)="previous()">Previo</button>
+        <button *ngIf="currentIndex !== 10" (click)="calculate()">Revisar</button>
+        <button *ngIf="currentIndex !== 10" (click)="next()">{{ currentIndex === 9 ? 'Enviar' : 'Siguiente' }}</button>
+      </div>
+    </div>
+  </div>
+</div>
+<app-footbar [nivelText]="'Nivel 5'"></app-footbar>
