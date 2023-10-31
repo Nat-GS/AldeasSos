@@ -1,1 +1,31 @@
-<p>estadistica3 works!</p>
+<app-navbar [navbarText]="'Lectura e interpretación de pictogramas'"></app-navbar>
+<div class="container1">
+
+<div class="container2">
+    <div class="card">
+      <h1>Ayúdame con estos problemas!</h1>
+      <div class="quiz-container">
+        <h2>Con la grafica de arriba, responde las preguntas:</h2>
+        
+        <div *ngIf="currentQuestionIndex < questions.length">
+          <h3>{{ questions[currentQuestionIndex].question}}</h3>
+          <div *ngFor="let option of questions[currentQuestionIndex].options">
+            <input 
+              type="radio" 
+              [value]="option" 
+              [(ngModel)]="selectedAnswer"
+              name="answers">
+            <label [innerHTML]="option"></label>
+          </div>
+          <br>
+          <button (click)="checkAnswer()">Responder</button>
+        </div>
+        
+        <div *ngIf="currentQuestionIndex === questions.length">
+          <h3>¡Has completado el quiz!</h3>
+        </div>
+        
+        </div>
+    </div>
+  </div>
+</div>
