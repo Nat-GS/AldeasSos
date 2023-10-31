@@ -1,157 +1,161 @@
-<div>
-    <h2>Ayuda a pingo con sus problemas matematicos de Equivalencias y Conversiones</h2>
+<div class="container1">
+    <div class="container2">
+        <div class="card">
+            <h2>Ayuda a pingo con sus problemas matematicos de Equivalencias y Conversiones</h2>
 
-    <form (ngSubmit)="checkResponse()" [formGroup] = "formulario">
-        <p>
-            1. Pingo quiere medir el área de su iceberg en Oceanía. Si su iceberg tiene forma cuadrada y un lado mide 5 metros, ¿cuál es el área en metros cuadrados?
-        </p>
-        <label>
-            <input type="radio" formControlName="respuesta1" value="-1"> 5 metros cuadrados
-        </label>
-        <br>
-        <label>
-            <input type="radio" formControlName="respuesta1" value="1"> 25 metros cuadrados
-        </label>
-        <br>
-        <label>
-            <input type="radio" formControlName="respuesta1" value="-2"> 10 metros cuadrados
-        </label>
+            <form (ngSubmit)="checkResponse()" [formGroup] = "formulario">
+                <p>
+                    1. Pingo quiere medir el área de su iceberg en Oceanía. Si su iceberg tiene forma cuadrada y un lado mide 5 metros, ¿cuál es el área en metros cuadrados?
+                </p>
+                <label>
+                    <input type="radio" formControlName="respuesta1" value="-1"> 5 metros cuadrados
+                </label>
+                <br>
+                <label>
+                    <input type="radio" formControlName="respuesta1" value="1"> 25 metros cuadrados
+                </label>
+                <br>
+                <label>
+                    <input type="radio" formControlName="respuesta1" value="-2"> 10 metros cuadrados
+                </label>
 
-        <p>
-            2. Pingo está recolectando conchas en la playa de Oceanía. Si coloca 10 conchas en un recipiente, ¿cuántas conchas ha recolectado después de llenar 3 recipientes?
-        </p>
-        <label>
-            <input type="radio" formControlName="respuesta2" value="1"> 30 conchas
-        </label>
-        <br>
-        <label>
-            <input type="radio" formControlName="respuesta2" value="-1"> 10 conchas
-        </label>
-        <br>
-        <label>
-            <input type="radio" formControlName="respuesta2" value="-2"> 3 conchas
-        </label>
+                <p>
+                    2. Pingo está recolectando conchas en la playa de Oceanía. Si coloca 10 conchas en un recipiente, ¿cuántas conchas ha recolectado después de llenar 3 recipientes?
+                </p>
+                <label>
+                    <input type="radio" formControlName="respuesta2" value="1"> 30 conchas
+                </label>
+                <br>
+                <label>
+                    <input type="radio" formControlName="respuesta2" value="-1"> 10 conchas
+                </label>
+                <br>
+                <label>
+                    <input type="radio" formControlName="respuesta2" value="-2"> 3 conchas
+                </label>
 
-        <p>
-            3. Pingo quiere medir el área de la playa de Oceanía. Si la playa tiene forma rectangular y mide 30 metros de largo y 10 metros de ancho, ¿cuál es el área de la playa?
-        </p>
-        <label>
-            <input type="radio" formControlName="respuesta3" value="-1"> 200 metros cuadrados
-        </label>
-        <br>
-        <label>
-            <input type="radio" formControlName="respuesta3" value="-2"> 350 metros cuadrados
-        </label>
-        <br>
-        <label>
-            <input type="radio" formControlName="respuesta3" value="1"> 300 metros cuadrados
-        </label>
+                <p>
+                    3. Pingo quiere medir el área de la playa de Oceanía. Si la playa tiene forma rectangular y mide 30 metros de largo y 10 metros de ancho, ¿cuál es el área de la playa?
+                </p>
+                <label>
+                    <input type="radio" formControlName="respuesta3" value="-1"> 200 metros cuadrados
+                </label>
+                <br>
+                <label>
+                    <input type="radio" formControlName="respuesta3" value="-2"> 350 metros cuadrados
+                </label>
+                <br>
+                <label>
+                    <input type="radio" formControlName="respuesta3" value="1"> 300 metros cuadrados
+                </label>
 
-        <p>
-            4. Pingo está recogiendo huevos de aves marinas en Oceanía. Si encuentra 4 docenas de huevos, ¿cuántos huevos tiene en total?
-        </p>
-        <label>
-            <input type="radio" formControlName="respuesta4" value="-2"> 51 huevos
-        </label>
-        <br>
-        <label>
-            <input type="radio" formControlName="respuesta4" value="-1"> 40 huevos
-        </label>
-        <br>
-        <label>
-            <input type="radio" formControlName="respuesta4" value="1"> 48 huevos
-        </label>
+                <p>
+                    4. Pingo está recogiendo huevos de aves marinas en Oceanía. Si encuentra 4 docenas de huevos, ¿cuántos huevos tiene en total?
+                </p>
+                <label>
+                    <input type="radio" formControlName="respuesta4" value="-2"> 51 huevos
+                </label>
+                <br>
+                <label>
+                    <input type="radio" formControlName="respuesta4" value="-1"> 40 huevos
+                </label>
+                <br>
+                <label>
+                    <input type="radio" formControlName="respuesta4" value="1"> 48 huevos
+                </label>
 
-        <p>
-            5. Pingo quiere llenar un cubo de agua de mar para enfriar su bebida. Si el cubo tiene un lado de 10 cm, ¿cuántos mililitros de agua puede contener?
-        </p>
-        <label>
-            <input type="radio" formControlName="respuesta5" value="1"> 1000 ml
-        </label>
-        <br>
-        <label>
-            <input type="radio" formControlName="respuesta5" value="-1"> 100 ml
-        </label>
-        <br>
-        <label>
-            <input type="radio" formControlName="respuesta5" value="2"> 1 litro
-        </label>
+                <p>
+                    5. Pingo quiere llenar un cubo de agua de mar para enfriar su bebida. Si el cubo tiene un lado de 10 cm, ¿cuántos mililitros de agua puede contener?
+                </p>
+                <label>
+                    <input type="radio" formControlName="respuesta5" value="1"> 1000 ml
+                </label>
+                <br>
+                <label>
+                    <input type="radio" formControlName="respuesta5" value="-1"> 100 ml
+                </label>
+                <br>
+                <label>
+                    <input type="radio" formControlName="respuesta5" value="2"> 1 litro
+                </label>
 
-        <p>
-            6. Pingo quiere medir el tamaño de un iceberg en metros cuadrados. Si el iceberg tiene una longitud de 8 metros y un ancho de 4 metros, ¿cuál es su área en metros cuadrados?
-        </p>
-        <label>
-            <input type="radio" formControlName="respuesta6" value="1"> 32 metros cuadrados
-        </label>
-        <br>
-        <label>
-            <input type="radio" formControlName="respuesta6" value="-2"> 40 metros cuadrados
-        </label>
-        <br>
-        <label>
-            <input type="radio" formControlName="respuesta6" value="-1"> 26 metros cuadrados
-        </label>
+                <p>
+                    6. Pingo quiere medir el tamaño de un iceberg en metros cuadrados. Si el iceberg tiene una longitud de 8 metros y un ancho de 4 metros, ¿cuál es su área en metros cuadrados?
+                </p>
+                <label>
+                    <input type="radio" formControlName="respuesta6" value="1"> 32 metros cuadrados
+                </label>
+                <br>
+                <label>
+                    <input type="radio" formControlName="respuesta6" value="-2"> 40 metros cuadrados
+                </label>
+                <br>
+                <label>
+                    <input type="radio" formControlName="respuesta6" value="-1"> 26 metros cuadrados
+                </label>
 
-        <p>
-            7. Pingo está construyendo un iglú en la Antártida. Si el iglú tiene una base cuadrada de 9 metros de lado, ¿cuál es su área en metros cuadrados?
-        </p>
-        <label>
-            <input type="radio" formControlName="respuesta7" value="-1"> 91 metros cuadrados
-        </label>
-        <br>
-        <label>
-            <input type="radio" formControlName="respuesta7" value="1"> 81 metros cuadrados
-        </label>
-        <br>
-        <label>
-            <input type="radio" formControlName="respuesta7" value="-2"> 18 metros cuadrados
-        </label>
+                <p>
+                    7. Pingo está construyendo un iglú en la Antártida. Si el iglú tiene una base cuadrada de 9 metros de lado, ¿cuál es su área en metros cuadrados?
+                </p>
+                <label>
+                    <input type="radio" formControlName="respuesta7" value="-1"> 91 metros cuadrados
+                </label>
+                <br>
+                <label>
+                    <input type="radio" formControlName="respuesta7" value="1"> 81 metros cuadrados
+                </label>
+                <br>
+                <label>
+                    <input type="radio" formControlName="respuesta7" value="-2"> 18 metros cuadrados
+                </label>
 
-        <p>
-            8. Pingo encuentra una concha submarina en Oceanía que tiene forma de un prisma rectangular. Si la longitud es de 12 cm, el ancho de 5 cm y la altura de 3 cm, ¿cuál es el volumen de la concha en centímetros cúbicos?
-        </p>
-        <label>
-            <input type="radio" formControlName="respuesta8" value="-1"> 200 centimetros cubicos
-        </label>
-        <br>
-        <label>
-            <input type="radio" formControlName="respuesta8" value="1"> 180 centimetros cubicos
-        </label>
-        <br>
-        <label>
-            <input type="radio" formControlName="respuesta8" value="-2"> 150 centimetros cubicos
-        </label>
+                <p>
+                    8. Pingo encuentra una concha submarina en Oceanía que tiene forma de un prisma rectangular. Si la longitud es de 12 cm, el ancho de 5 cm y la altura de 3 cm, ¿cuál es el volumen de la concha en centímetros cúbicos?
+                </p>
+                <label>
+                    <input type="radio" formControlName="respuesta8" value="-1"> 200 centimetros cubicos
+                </label>
+                <br>
+                <label>
+                    <input type="radio" formControlName="respuesta8" value="1"> 180 centimetros cubicos
+                </label>
+                <br>
+                <label>
+                    <input type="radio" formControlName="respuesta8" value="-2"> 150 centimetros cubicos
+                </label>
 
-        <p>
-            9. Pingo quiere medir el volumen de un iceberg en Oceanía. Si el iceberg tiene una longitud de 20 metros, un ancho de 10 metros y una altura de 15 metros, ¿cuál es su volumen en metros cúbicos?
-        </p>
-        <label>
-            <input type="radio" formControlName="respuesta9" value="1"> 3000 metros cubicos
-        </label>
-        <br>
-        <label>
-            <input type="radio" formControlName="respuesta9" value="-1"> 2000 metros cubicos
-        </label>
-        <br>
-        <label>
-            <input type="radio" formControlName="respuesta9" value="-2"> 5000 metros cubicos
-        </label>
+                <p>
+                    9. Pingo quiere medir el volumen de un iceberg en Oceanía. Si el iceberg tiene una longitud de 20 metros, un ancho de 10 metros y una altura de 15 metros, ¿cuál es su volumen en metros cúbicos?
+                </p>
+                <label>
+                    <input type="radio" formControlName="respuesta9" value="1"> 3000 metros cubicos
+                </label>
+                <br>
+                <label>
+                    <input type="radio" formControlName="respuesta9" value="-1"> 2000 metros cubicos
+                </label>
+                <br>
+                <label>
+                    <input type="radio" formControlName="respuesta9" value="-2"> 5000 metros cubicos
+                </label>
 
-        <p>
-            10. Pingo quiere medir el área de una playa en Oceanía. Si la playa tiene una longitud de 50 metros y un ancho de 30 metros, ¿cuál es su área en metros cuadrados?
-        </p>
-        <label>
-            <input type="radio" formControlName="respuesta10" value="-1"> 800 metros cuadrados
-        </label>
-        <br>
-        <label>
-            <input type="radio" formControlName="respuesta10" value="-2"> 2500 metros cuadrados
-        </label>
-        <br>
-        <label>
-            <input type="radio" formControlName="respuesta10" value="1"> 1500 metros cuadrados
-        </label>
-
-        <button>Enviar</button>
-    </form>
+                <p>
+                    10. Pingo quiere medir el área de una playa en Oceanía. Si la playa tiene una longitud de 50 metros y un ancho de 30 metros, ¿cuál es su área en metros cuadrados?
+                </p>
+                <label>
+                    <input type="radio" formControlName="respuesta10" value="-1"> 800 metros cuadrados
+                </label>
+                <br>
+                <label>
+                    <input type="radio" formControlName="respuesta10" value="-2"> 2500 metros cuadrados
+                </label>
+                <br>
+                <label>
+                    <input type="radio" formControlName="respuesta10" value="1"> 1500 metros cuadrados
+                </label>
+                <br>
+                <button>Enviar</button>
+            </form>
+        </div>
+    </div>
 </div>
