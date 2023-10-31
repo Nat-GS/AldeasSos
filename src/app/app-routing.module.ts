@@ -20,8 +20,7 @@ const routes: Routes = [
   { path: 'app-nivel4', component: Nivel4Component },
   { path: 'app-nivel5', component: Nivel5Component },
   { path: 'app-nivel6', component: Nivel6Component },
-  { path: 'potencia1', component: Potencia1Component },
-  { path: 'app-mapa-curso-quinto', component: MapaCursoQuintoComponent },
+  { path: 'potencia1', component: Potencia1Component }, 
   { path: 'potencia2', component: Potencia2Component },
   { path: 'potencia3', component: Potencia3Component },
 ];
