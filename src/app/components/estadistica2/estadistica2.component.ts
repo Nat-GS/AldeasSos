@@ -10,24 +10,24 @@ export class Estadistica2Component {
   selectedAnswer = '';
   questions = [
     {
-      question: '¿Cuántos estudiantes preferen ver las Tv clases?',
-      options: ['8', '10', '12'],
-      correctAnswer: '10'
+      question: '¿Cuál es el equipo con mayor apoyo? ',
+      options: ['BOLÍVAR', 'THE STRONGEST', 'BOCA', 'WILSTERMAN', 'RIVER PLATE','ALWAYS READY'],
+      correctAnswer: 'BOCA'
     },
     {
-      question: '¿Cuántos estudiantes preferen ver dibujos animados?',
-      options: ['4', '6', '8'],
-      correctAnswer: '6'
+      question: '¿Cuál es la cantidad de apoyo que tiene ese equipo?',
+      options: ['4', '5', '8','10'],
+      correctAnswer: '5'
     },
     {
-      question: '¿Cuántos estudiantes ven dibujos animados y Tv clases?',
-      options: ['14', '16', '18'],
-      correctAnswer: '16'
+      question: '¿Cuál es el equipo con menor apoyo?',
+      options: ['BOLÍVAR', 'THE STRONGEST', 'BOCA', 'WILSTERMAN', 'RIVER PLATE','ALWAYS READY'],
+      correctAnswer: 'WILSTERMAN'
     },
     {
-      question: '¿Cuál es el programa favorito?',
-      options: ['Dibujos Animados', 'TV CLASES', 'Películas'],
-      correctAnswer: 'TV CLASES'
+      question: '¿Cuál es la cantidad de apoyo que tiene ese equipo?',
+      options: ['2', '5', '4.5','3'],
+      correctAnswer: '2'
     }
     
 ];

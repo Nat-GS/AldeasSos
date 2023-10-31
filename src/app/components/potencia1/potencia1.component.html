@@ -1,3 +1,7 @@
+<app-navbar [navbarText]="'Potencias'"></app-navbar>
+<div class="container1">
+  <div class="container2">
+    <div class="card2">
 <div class="container">
     <h1>Aprendamos Potencias juntos</h1>s
     <div class="contenedorletras">
@@ -14,12 +18,12 @@
             <p *ngIf="step === 2">Después los 3 pisos en cada edificio</p>
             <p *ngIf="step === 3">Y finalmente los 3 jugadores en cada piso de los edificios</p>
           </div>
-        
+
           <div class="building">
             <div *ngFor="let block of blocks" class="block">
               <div *ngFor="let floor of block.floors" class="floor">
                 <div *ngFor="let apartment of floor.apartments" class="apartment">
-                  <img *ngIf="showPlayers" src="path_to_your_image.jpg" alt="Jugador">
+                  <img *ngIf="showPlayers" src="../../assets/jugador_futbol.jpg" alt="Jugador">
                 </div>
               </div>
             </div>
@@ -64,11 +68,16 @@ Cuando un producto tiene sus factores iguales, podemos expresarlos en forma de P
                     <br>• Exponente: es la cantidad de veces que se multiplica la base.
                     <br>• Potencia: es el producto de multiplicar factores iguales.</p>
             <div class="centrear">
-                <img src="/src/assets/potencia.jpg" alt="imagen potencia">
+                <img src="../../assets/potencia.jpg" alt="imagen potencia"  width="500" height="500">
+
                 
             </div>
                     
                 </div>
           
         </div>
+
+</div>
+</div>
+</div>
   
