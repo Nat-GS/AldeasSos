@@ -1,5 +1,58 @@
-<div>
-    <h2>Ayudame a resolver estos problemas!:</h2>
+<app-navbar [navbarText]="'Regla de tres simple'"></app-navbar>
+<div class="container1">
+  <div class="container2">
+      <div class="card2">
+          <h4>Regla de tres</h4>
+          <img src="../../assets/images/nivel5/sandwich.png" width="70" height="70">
+          <p>Imagina que tienes una receta que te dice que necesitas 4 rebanadas de pan para hacer 2 sándwiches. Ahora, si quieres hacer solo 1 sándwich en lugar de 2, ¿cuántas rebanadas de pan necesitas? Usaremos la regla de tres simple para resolverlo.
+            <br>
+            <br>
+            <strong>Primero</strong>, haces una proporción: 4 rebanadas de pan corresponden a 2 sándwiches.</p>
+            <img src="../../assets/images/nivel5/un-pan.png"  width="60" height="60">
+            <img src="../../assets/images/nivel5/un-pan.png"  width="60" height="60">
+            <img src="../../assets/images/nivel5/un-pan.png"  width="60" height="60">
+            <img src="../../assets/images/nivel5/un-pan.png"  width="60" height="60">
+            <h1>=</h1>
+            <img src="../../assets/images/nivel5/sandwich.png" width="60" height="60">
+            <img src="../../assets/images/nivel5/sandwich.png" width="60" height="60">
+            <br>
+            <strong>Luego</strong>, cruzas las cantidades desconocidas: ¿cuántas rebanadas de pan corresponden a 1 sándwich?
+            <br>
+            Para resolverlo, multiplicas: 4 rebanadas de pan x 1 sándwich = 4 rebanadas de pan.
+            <br>
+      </div>
+      <div class="card2">
+          <h4>Regla de tres</h4>
+          <p><br>
+            <strong>Después</strong>, divides por el número conocido: 4 rebanadas de pan / 2 sándwiches = 2 rebanadas de pan.</p>
+            <br>
+            <img src="../../assets/images/nivel5/un-pan.png"  width="60" height="60">
+            <img src="../../assets/images/nivel5/un-pan.png"  width="60" height="60">
+            <img src="../../assets/images/nivel5/un-pan.png"  width="60" height="60">
+            <img src="../../assets/images/nivel5/un-pan.png"  width="60" height="60">
+            <br>
+            <img src="../../assets/images/nivel2/linea.png"  width="300" height="50">
+            <br>
+            <img src="../../assets/images/nivel5/sandwich.png" width="60" height="60">
+            <img src="../../assets/images/nivel5/sandwich.png" width="60" height="60">
+            <h1>=</h1>
+            <img src="../../assets/images/nivel5/un-pan.png"  width="60" height="60">
+            <img src="../../assets/images/nivel5/un-pan.png"  width="60" height="60">
+            <br>
+            <p><strong>Entonces</strong>, para hacer 1 sándwich, necesitas 2 rebanadas de pan. La regla de tres simple te ayuda a ajustar la cantidad de ingredientes según el número de sándwiches que quieras hacer. ¡Es así de fácil!</p>
+      </div>
+  </div>
+  <div class="container2">
+    <div class="card">
+      <div class="video-container">
+        <h4>Apredamos con un video!</h4>
+        <iframe width="600" height="400" src="https://youtu.be/Xphb-tzJj24" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+  <div class="container2">
+    <div class="card">
+      <h1>Ayúdame con estos problemas!</h1>
     <!--Ejercicio 1-->
     <p pnumeroe1="5" snumeroe1="3" tnumeroe1="200">
         1. Si Pingo observa una fila de 5 arrecifes, esta fila tiene un total de 200 corales, ¿cuántos corales hay en el arrecife número 3?
@@ -189,9 +242,13 @@
     </form>
     <p>{{ resultado10 }}</p>
     <br>
+    <div class="button-container">
+        <button (click)="verificarRespuestas()">Verificar Respuestas</button>
+        <button (click)="pasardenivel()">Siguiente nivel</button>
+    </div>
 
-    <button (click)="verificarRespuestas()">Verificar Respuestas</button>
-    <br>
-    <button (click)="pasardenivel()">Siguiente nivel</button>
+    </div>
+  </div>
 </div>
-  
+<app-footbar [nivelText]="'Nivel 5'"></app-footbar>
+
