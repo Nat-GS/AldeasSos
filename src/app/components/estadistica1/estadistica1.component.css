@@ -75,3 +75,9 @@ button:hover {
   .preguntas{
     font-size: 45px;
   }
+
+  input[type="radio"] {
+    -ms-transform: scale(1.9); /* IE 9 */
+    -webkit-transform: scale(1.9); /* Chrome, Safari, Opera */
+    transform: scale(1.9);
+  }

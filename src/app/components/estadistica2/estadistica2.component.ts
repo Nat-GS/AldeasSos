@@ -16,8 +16,8 @@ export class Estadistica2Component {
     },
     {
       question: '¿Cuál es la cantidad de apoyo que tiene ese equipo?',
-      options: ['4', '5', '8','10'],
-      correctAnswer: '5'
+      options: ['30','45', '50', '80','20'],
+      correctAnswer: '50'
     },
     {
       question: '¿Cuál es el equipo con menor apoyo?',
@@ -26,8 +26,8 @@ export class Estadistica2Component {
     },
     {
       question: '¿Cuál es la cantidad de apoyo que tiene ese equipo?',
-      options: ['2', '5', '4.5','3'],
-      correctAnswer: '2'
+      options: ['20', '50', '45','30','10'],
+      correctAnswer: '20'
     }
     
 ];
