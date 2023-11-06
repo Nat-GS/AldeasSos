@@ -4,12 +4,16 @@
         <div class="card2">
             <h4>Razones</h4>
             <img src="../../assets/images/nivel4/apple.png" width="100" height="100">
-            <p>Es como decir cuántas veces algo es más grande o más pequeño que otra cosa. Por ejemplo, si tienes 3 manzanas y 2 naranjas, la razón de manzanas a naranjas es 3/2.</p>
+            <p>
+                Es como decir cuántas veces algo es más grande o más pequeño que otra cosa. Por ejemplo, si tienes 3 manzanas y 2 naranjas, la razón de manzanas a naranjas es 3/2.
+            </p>
         </div>
         <div class="card2">
             <h4>Proporciones</h4>
             <img src="../../assets/images/nivel4/orange.png"  width="100" height="100">
-            <p>Es cuando comparas dos razones. Por ejemplo, si tienes 3 manzanas y 2 naranjas, y yo tengo 6 manzanas y 4 naranjas, la proporción de manzanas a naranjas en ambos casos es la misma, 3/2.</p>
+            <p>
+                Es cuando comparas dos razones. Por ejemplo, si tienes 3 manzanas y 2 naranjas, y yo tengo 6 manzanas y 4 naranjas, la proporción de manzanas a naranjas en ambos casos es la misma, 3/2.
+            </p>
         </div>
     </div>
     <div class="container2">
@@ -21,161 +25,7 @@
     </div>
     <div class="container2">
         <div class="card">
-            <h2>Ayuda a pingo con sus problemas matematicos de razon y proporcion</h2>
-
-            <form (ngSubmit)="checkResponse()" [formGroup] = "formulario">
-                <p>
-                    1. Pingo quiere comprar 4 cajas de pescado. Cada caja contiene 10 peces. ¿Cuántos peces en total comprará Pingo?
-                </p>
-                <label>
-                    <input type="radio" formControlName="respuesta1" value="-1"> 30 peces en total
-                </label>
-                <br>
-                <label>
-                    <input type="radio" formControlName="respuesta1" value="1"> 40 peces en total
-                </label>
-                <br>
-                <label>
-                    <input type="radio" formControlName="respuesta1" value="-2"> 35 peces en total
-                </label>
-
-                <p>
-                    2. Pingo tiene 5 amigos pingüinos. Si quiere repartir sus 20 peces en partes iguales entre ellos, ¿cuántos peces obtendrá cada amigo?
-                </p>
-                <label>
-                    <input type="radio" formControlName="respuesta2" value="1"> Cada amigo recibira 4 peces
-                </label>
-                <br>
-                <label>
-                    <input type="radio" formControlName="respuesta2" value="-1"> Cada amigo recibira 5 peces
-                </label>
-                <br>
-                <label>
-                    <input type="radio" formControlName="respuesta2" value="-2"> Cada amigo recibira 3 peces
-                </label>
-
-                <p>
-                    3. Pingo está planeando nadar en el océano durante 2 horas al día. Si pasa una semana en Oceanía, ¿cuántas horas pasará nadando en total?
-                </p>
-                <label>
-                    <input type="radio" formControlName="respuesta3" value="-1"> Pasara 6 horas nadando
-                </label>
-                <br>
-                <label>
-                    <input type="radio" formControlName="respuesta3" value="-2"> Pasara 12 horas nadando
-                </label>
-                <br>
-                <label>
-                    <input type="radio" formControlName="respuesta3" value="1"> Pasara 14 horas nadando
-                </label>
-
-                <p>
-                    4. Pingo tiene una colección de conchas de mar. Tiene 15 conchas de diferentes tamaños, y 9 de ellas son pequeñas. ¿Cuál es la razón de conchas pequeñas a conchas en general?
-                </p>
-                <label>
-                    <input type="radio" formControlName="respuesta4" value="-2"> La razon es de 9:5
-                </label>
-                <br>
-                <label>
-                    <input type="radio" formControlName="respuesta4" value="-1"> La razon es de 15:9
-                </label>
-                <br>
-                <label>
-                    <input type="radio" formControlName="respuesta4" value="1"> La razon es de 9:15
-                </label>
-
-                <p>
-                    5. Pingo quiere llenar su pecera con agua. La pecera tiene 60 litros de capacidad, y ya ha llenado 3/5 de la pecera. ¿Cuántos litros de agua faltan por llenar?
-                </p>
-                <label>
-                    <input type="radio" formControlName="respuesta5" value="1"> Faltan 24 litros para llenar la pecera
-                </label>
-                <br>
-                <label>
-                    <input type="radio" formControlName="respuesta5" value="-1"> Faltan 3 litros para llenar la pecera
-                </label>
-                <br>
-                <label>
-                    <input type="radio" formControlName="respuesta5" value="-2"> Faltan 20 litros para llenar la pecera
-                </label>
-
-                <p>
-                    6. Pingo quiere comprar algunos libros sobre la vida marina. En una tienda, hay 12 libros sobre pingüinos y 18 libros sobre otros animales marinos. ¿Cuál es la proporción de libros sobre pingüinos a libros sobre otros animales marinos?
-                </p>
-                <label>
-                    <input type="radio" formControlName="respuesta6" value="1"> La proporcion es de 12:18
-                </label>
-                <br>
-                <label>
-                    <input type="radio" formControlName="respuesta6" value="2"> La proporcion es de 2:3
-                </label>
-                <br>
-                <label>
-                    <input type="radio" formControlName="respuesta6" value="-1"> La proporcion es de 12:3
-                </label>
-
-                <p>
-                    7. Pingo camina a una velocidad de 2 km por hora. Si quiere caminar 8 km para explorar la costa, ¿cuántas horas le llevará?
-                </p>
-                <label>
-                    <input type="radio" formControlName="respuesta7" value="-1"> Llevara 16 horas
-                </label>
-                <br>
-                <label>
-                    <input type="radio" formControlName="respuesta7" value="1"> Llevara 4 horas
-                </label>
-                <br>
-                <label>
-                    <input type="radio" formControlName="respuesta7" value="-2"> Llevara 14 horas
-                </label>
-
-                <p>
-                    8. Pingo encontró un banco de peces en el océano. En el banco, hay 30 peces de colores y 90 peces rayados. ¿Cuál es la razón de peces de colores a peces rayados?
-                </p>
-                <label>
-                    <input type="radio" formControlName="respuesta8" value="-1"> La razón es 3:6
-                </label>
-                <br>
-                <label>
-                    <input type="radio" formControlName="respuesta8" value="1"> La razón es 30:90
-                </label>
-                <br>
-                <label>
-                    <input type="radio" formControlName="respuesta8" value="2"> La razón es 1:3
-                </label>
-
-                <p>
-                    9. Pingo quiere construir un castillo de arena en la playa. Mide 3 metros de altura. Si la altura de su sombra es de 1 metro, ¿cuál es la razón de la altura del castillo de arena a la altura de la sombra?
-                </p>
-                <label>
-                    <input type="radio" formControlName="respuesta9" value="1"> La razón es 3:1
-                </label>
-                <br>
-                <label>
-                    <input type="radio" formControlName="respuesta9" value="-1"> La razón es 13:1
-                </label>
-                <br>
-                <label>
-                    <input type="radio" formControlName="respuesta9" value="-2"> La razón es 3:11
-                </label>
-
-                <p>
-                    10. Pingo quiere volar cometas en la playa. Ha traído 4 cometas pequeñas y 2 cometas grandes. ¿Cuál es la razón de cometas pequeñas a cometas grandes?
-                </p>
-                <label>
-                    <input type="radio" formControlName="respuesta10" value="1"> La razón es 4:2
-                </label>
-                <br>
-                <label>
-                    <input type="radio" formControlName="respuesta10" value="-1"> La razón es 4:1
-                </label>
-                <br>
-                <label>
-                    <input type="radio" formControlName="respuesta10" value="2"> La razón es 2:1
-                </label>
-                <br>
-                <button>Enviar</button>
-            </form>
+            <iframe style="max-width:100%" src="https://wordwall.net/es/embed/e8011ec76bc7444489a5a93cf9e0ff36?themeId=55&templateId=3&fontStackId=0" width="1000" height="600" frameborder="0" allowfullscreen></iframe>
         </div>
     </div>
 </div>
