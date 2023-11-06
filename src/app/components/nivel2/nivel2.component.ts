@@ -38,7 +38,7 @@ export class Nivel2Component {
     {
       title: 'Problema 5',
       content: '<p><strong>5. Suma de fracciones homogéneas y heterogéneas:</strong></p>' +
-        '<p>Pingo recogió 1/4 de un balde de estrellas de mar y 3/5 de un balde de conchas marinas. ¿Cuántas fracciones de un balde lleno tiene en total?</p>' +
+        '<p>Pingo recolectó 2/5 de un balde de caracoles y 1/4 de un balde de cangrejos ermitaños. Si luego combinó los dos tipos de criaturas en un solo balde, ¿cuántas fracciones de un balde lleno tiene en total?</p>' +
         '' +
         '<p><strong>Respuesta:</strong></p>'
     },
