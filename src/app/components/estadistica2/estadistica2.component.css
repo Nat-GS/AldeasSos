@@ -69,3 +69,9 @@ button {
 button:hover {
     background-color: #FFEA20;
 }
+.quiz-container{
+    font-size: 30px;
+  }
+  .preguntas{
+    font-size: 45px;
+  }

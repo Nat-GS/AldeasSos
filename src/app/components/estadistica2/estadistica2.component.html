@@ -44,7 +44,7 @@
         
         <div *ngIf="currentQuestionIndex < questions.length">
           <h3>{{ questions[currentQuestionIndex].question}}</h3>
-          <div *ngFor="let option of questions[currentQuestionIndex].options">
+          <div *ngFor="let option of questions[currentQuestionIndex].options" class="preguntas">
             <input 
               type="radio" 
               [value]="option" 
