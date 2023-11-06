@@ -1,8 +1,8 @@
 
-<app-navbar [navbarText]="'Estadistica'"></app-navbar>
+<app-navbar [navbarText]="'Estadística'"></app-navbar>
 <div class="container1">
   <div class="container2">
-      <div class="card2">
+      <div class="card">
           <h2>Estadística: ¡Aprende con imágenes!</h2>
           <p>Historia de Bella Vista: <br>
             Hoy en Bella Vista tuvieron una votación para elegir a su líder. Los votos se representaron con rayitas. Imagina que cada rayita es un voto para alguien. ¡Vamos a ver quién ganó!</p>
@@ -13,29 +13,26 @@
 </div>    
   <div class="container2">
     <div class="card">
-      <div class="video-container">
-        <h2>Apredamos con un video!</h2>
+        <h1>Apredamos con un video!</h1>
         
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/nFB-1Y1yMdo?si=-5j_PwFl-q_PH6OL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-      </div>
+        <iframe width="800" height="500" src="https://www.youtube.com/embed/nFB-1Y1yMdo?si=-5j_PwFl-q_PH6OL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
     </div>
   </div>
 
   <div class="container2">
     <div class="card">
-        <h2>Ejemplo: <br> 
-            Se realiza un censo de niñas y niños por año de escolaridad para conocer la
-            cantidad de niñas y niños.</h2>
+        <h2>Ejemplo:</h2> 
+            <p>Se realiza un censo de niñas y niños por año de escolaridad para conocer la
+            cantidad de niñas y niños.</p>
         
         <img src="../../assets/images/nivel10/estadistica_img2.png" width="600" height="400">
-        <h3>Partes de una representación pictográfca
+        <p>Partes de una representación pictográfca</p>
         <br>De acuerdo al cuadro anterior respondemos las siguientes preguntas:
-                <p>¿Cuántas niñas y niños estudian en el Quinto año de escolaridad? <br>
-                    De Cuarto a Sexto, ¿cuántas niñas y cuántos niños estudian?</p>
+                <strong><p>¿Cuántas niñas y niños estudian en el Quinto año de escolaridad? <br>
+                    De Cuarto a Sexto, ¿cuántas niñas y cuántos niños estudian?</p></strong>
 
-       <h3>Realizamos una encuesta sobre el color de las movilidades que pasan por
-                        tu Unidad Educativa. Representamos en un pictograma e interpretamos.</h3>
-        </h3>
+       <p>Realizamos una encuesta sobre el color de las movilidades que pasan por
+                        tu Unidad Educativa. Representamos en un pictograma e interpretamos.</p>
 
     </div>
 
@@ -80,10 +77,10 @@
     <div class="card">
       <h1>Ayúdame con estos problemas!</h1>
       <div class="quiz-container">
-        <h2>Con la grafica de arriba, responde las preguntas:</h2>
+        <h4>Con la grafica de arriba, responde las preguntas:</h4>
         
         <div *ngIf="currentQuestionIndex < questions.length">
-          <h3>{{ questions[currentQuestionIndex].question}}</h3>
+          <h4>{{ questions[currentQuestionIndex].question}}</h4>
           <div *ngFor="let option of questions[currentQuestionIndex].options"  class="preguntas">
             <input 
               type="radio" 
@@ -92,6 +89,7 @@
               name="answers">
             <label [innerHTML]="option"></label>
           </div>
+          <br>
           <button (click)="checkAnswer()">Responder</button>
         </div>
         

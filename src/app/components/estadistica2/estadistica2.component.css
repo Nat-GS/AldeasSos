@@ -48,10 +48,6 @@
 }
 
   
-h1 {
-    font-size: 24px;
-}
-  
 .button-container {
     margin-top: 20px;
 }
@@ -70,10 +66,10 @@ button:hover {
     background-color: #FFEA20;
 }
 .quiz-container{
-    font-size: 30px;
+    font-size: 20px;
   }
   .preguntas{
-    font-size: 45px;
+    font-size: 20px;
   }
   input[type="radio"] {
     -ms-transform: scale(1.9); /* IE 9 */

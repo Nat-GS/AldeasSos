@@ -2,7 +2,7 @@
 <app-navbar [navbarText]="'Lectura e interpretación de pictogramas'"></app-navbar>
 <div class="container1">
   <div class="container2">
-      <div class="card2">
+      <div class="card">
           <h2>Lectura e interpretación de pictogramas</h2>
           <p>Piensa...
             El maestro Israel del curso 6to de primaria, dio como tarea a los estudiantes Néstor y
@@ -40,10 +40,10 @@
     <div class="card">
       <h1>Ayúdame con estos problemas!</h1>
       <div class="quiz-container">
-        <h2>Con la grafica de arriba, responde las preguntas:</h2>
+        <h4>Con la grafica de arriba, responde las preguntas:</h4>
         
         <div *ngIf="currentQuestionIndex < questions.length">
-          <h3>{{ questions[currentQuestionIndex].question}}</h3>
+          <h4>{{ questions[currentQuestionIndex].question}}</h4>
           <div *ngFor="let option of questions[currentQuestionIndex].options" class="preguntas">
             <input 
               type="radio" 

@@ -77,7 +77,6 @@ button:hover {
     flex-direction: column;
     align-items: center;
     gap: 20px;
-    font-size: 20px;
   }
 .contenedorletras{
     width: 80%;
@@ -126,10 +125,10 @@ button:hover {
   }
   
 .quiz-container{
-  font-size: 30px;
+  font-size: 20px;
 }
 .preguntas{
-  font-size: 45px;
+  font-size: 30px;
 }
 input[type="radio"] {
   -ms-transform: scale(1.9); /* IE 9 */

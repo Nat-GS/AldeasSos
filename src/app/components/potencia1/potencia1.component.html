@@ -5,13 +5,13 @@
       <div class="container">
           <h1>Aprendamos Potencias juntos</h1>
           <div class="contenedorletras">
-          <h2>En el mundial de fútbol Qatar 2022 hay una villa de deportistas donde
+          <p>En el mundial de fútbol Qatar 2022 hay una villa de deportistas donde
               residen los jugadores de fútbol durante la celebración de este torneo.
               <br>La villa de deportistas tiene TRES edificios de TRES pisos, 
               <br>en cada piso hay TRES departamentos
               <br>y en cada departamento residen TRES futbolistas. 
               <br> <br>   Se debe calcular el NUMERO de futbolistas
-              que residen (viven) en la villa de deportistas.</h2>
+              que residen (viven) en la villa de deportistas.</p>
           </div>
 <!-- ... -->
 
@@ -51,6 +51,7 @@
                                   número que vamos a multiplicar se llama base, la cantidad de veces que se multiplica,
                                   se llama exponente.
                               <br>
+                              <br>
 
                               Ejemplos:
                               <br>
@@ -59,7 +60,7 @@
                               • 2<sup>4</sup> = 2 x 2 x 2 x 2 = 16<br>
                               • 2<sup>5</sup> = 2 x 2 x 2 x 2 x 2 = 32<br>
                               • 3<sup>2</sup> = 3 x 3 = 9<br>
-                              • 3<sup>3</sup> = 3 x 3 x 3 = 27<br>
+                              • 3<sup>3</sup> = 3 x 3 x 3 = 27<br><br>
 
                               Cuando un producto tiene sus factores iguales, podemos expresarlos en forma de POTENCIA:
                               <br> <br>
@@ -78,12 +79,11 @@
         </div>
         <div class="container2">
         <div class="card2">
-          <h2>Analizamos y resolvemos. <br>
-            Si tenemos cinco recipientes, cada uno con
+          <h1>Analizamos y resolvemos.</h1> <br>
+            <h4>Si tenemos cinco recipientes, cada uno con
               cinco bolsas en cuyo interior hay cinco canicas, ¿cuántas canicas en total tenemos?
-            </h2>
-              <br> 
-              <h2>RESPUESTA: 5x5x5 = 125 canicas en total</h2>
+            </h4>
+              <h4>RESPUESTA: 5x5x5 = 125 canicas en total</h4>
               <br>
               <h1>Elementos de una potencia:</h1>
               <p>
@@ -91,7 +91,7 @@
                   <br>• Exponente: es la cantidad de veces que se multiplica la base.
                   <br>• Potencia: es el producto de multiplicar factores iguales.</p>
           
-            <img src="../../assets/potencia.jpg" alt="imagen potencia" class="imagen">
+            <img src="../../assets/potencia.jpg" alt="imagen potencia" class="imagen" width="200px" height="200px">
           </div>
         </div>
     
@@ -99,7 +99,7 @@
   <div class="container2">
   <div class="card2">
         <div class="quiz-container">
-          <h2>Escribir cada multiplicación en forma de potencia.</h2>
+          <h3>Escribir cada multiplicación en forma de potencia.</h3>
           
           <div *ngIf="currentQuestionIndex < questions.length">
             <h3>{{ questions[currentQuestionIndex].multiplication }}</h3>
@@ -139,5 +139,5 @@
         </div>
       </div>
     </div>
-
+    <app-footbar [nivelText]="'Nivel 5'"></app-footbar>
   
