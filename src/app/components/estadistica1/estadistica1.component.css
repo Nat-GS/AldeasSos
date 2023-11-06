@@ -70,10 +70,10 @@ button:hover {
     background-color: #FFEA20;
 }
 .quiz-container{
-    font-size: 30px;
+    font-size: 20px;
   }
   .preguntas{
-    font-size: 45px;
+    font-size: 30px;
   }
 
   input[type="radio"] {
