@@ -11,7 +11,7 @@ export class NavbarComponent {
   audioElement: HTMLAudioElement;
 
   constructor() {
-    this.audioElement = new Audio('../../assets/sounds/playa_1.mp3'); 
+    this.audioElement = new Audio('../../assets/sounds/Fortnite-Coral-Chorus-Lobby-Music.mp3'); 
   }
 
   toggleSound() {
